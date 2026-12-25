@@ -1,17 +1,26 @@
-# Phoneway Digital Whiteboard 1.5.0
+<div align="center">
+
+# **digital-whiteboard**
+
+## **Phoneway Digital Whiteboard 1.5.0**
 
 **Free Windows digital whiteboard for classroom teaching, pen drawing, PDF annotation, and export.**
 
 Phoneway Digital Whiteboard is a native offline Windows x64 app from Phoneway Technical Institute. Teach, draw, annotate PDFs, and export PNG or PDF from a portable EXE.
 
-[Download Digital Whiteboard EXE](https://github.com/Phoneway/digital-whiteboard/releases/latest) · [All Phoneway tools](https://github.com/Phoneway/phoneway-open-source) · [MIT License](LICENSE)
+**Repository:** **[Phoneway/digital-whiteboard](https://github.com/Phoneway/digital-whiteboard)**
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?logo=windows&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-00599C?logo=cplusplus&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-2ea44f)
-![Release](https://img.shields.io/github/v/release/Phoneway/digital-whiteboard)
+[![Download EXE](https://img.shields.io/badge/DOWNLOAD-EXE-D4AF37?style=for-the-badge&logo=windows&logoColor=111111)](https://github.com/Phoneway/digital-whiteboard/releases/latest)
+[![All Phoneway tools](https://img.shields.io/badge/ALL-PHONEWAY%20TOOLS-111111?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/Phoneway/phoneway-open-source)
+[![MIT License](https://img.shields.io/badge/LICENSE-MIT-D4AF37?style=for-the-badge)](LICENSE)
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-111111?style=for-the-badge&logo=windows&logoColor=D4AF37)
+![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-111111?style=for-the-badge&logo=cplusplus&logoColor=D4AF37)
+![Release](https://img.shields.io/github/v/release/Phoneway/digital-whiteboard?style=for-the-badge&color=D4AF37&labelColor=111111)
 
 ![Phoneway Digital Whiteboard classroom app](docs/screenshots/app.png)
+
+</div>
 
 ## Features
 
