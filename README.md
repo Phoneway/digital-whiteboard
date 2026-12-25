@@ -1,10 +1,43 @@
 # Phoneway Digital Whiteboard 1.5.0
 
-PHONEWAY TECHNICAL INSTITUTE | Windows 10 x64, Windows 11 x64, and later Windows | Portable local development build
+**Free Windows digital whiteboard for classroom teaching, pen drawing, PDF annotation, and export.**
 
-Free native Windows x64 classroom whiteboard. Download the portable EXE from [GitHub Releases](https://github.com/Phoneway/digital-whiteboard/releases/latest). No installer and no administrator rights.
+Phoneway Digital Whiteboard is a native offline Windows x64 app from Phoneway Technical Institute. Teach, draw, annotate PDFs, and export PNG or PDF from a portable EXE.
 
-![Phoneway Digital Whiteboard](docs/screenshots/app.png)
+[Download Digital Whiteboard EXE](https://github.com/Phoneway/digital-whiteboard/releases/latest) · [All Phoneway tools](https://github.com/Phoneway/phoneway-open-source) · [MIT License](LICENSE)
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?logo=windows&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-00599C?logo=cplusplus&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-2ea44f)
+![Release](https://img.shields.io/github/v/release/Phoneway/digital-whiteboard)
+
+![Phoneway Digital Whiteboard classroom app](docs/screenshots/app.png)
+
+## Features
+
+- Classroom and editor workspaces
+- Pen, eraser, shapes, text, images, ruler, and laser pointer
+- PDF import, PNG/PDF export, undo/redo, and local recovery
+- Mouse, pen, and touch drawing
+- Dark theme and Light toggle
+- Portable EXE for Windows 10 x64, Windows 11 x64, and later Windows
+
+## Download
+
+Get `PhonewayDigitalWhiteboard.exe` from [GitHub Releases](https://github.com/Phoneway/digital-whiteboard/releases/latest).
+
+## FAQ
+
+**Does it need an installer?** No. The release is a portable Windows EXE.  
+**Can I annotate a PDF?** Yes. Import PDF pages, draw over them, and export.  
+**Which Windows versions are supported?** Windows 10 x64, Windows 11 x64, and later Windows.
+
+## Keywords
+
+Windows digital whiteboard, classroom whiteboard software, free teaching whiteboard, PDF annotation Windows, Phoneway Digital Whiteboard.
+
+---
+
 
 Open `PhonewayDigitalWhiteboard.exe` to start in the full-screen Classroom workspace with a black board. The bottom dock gives direct access to pen, eraser, shapes, text, images, classroom tools, undo/redo, backgrounds and page navigation. Select Pen for three brush modes, five thickness presets, 24 ink colors and a custom color. Select Board for six paper colors, plain/grid/ruled patterns and a custom background. A new classroom page inherits the selected paper color and pattern. Click Screen or press F11 to toggle fullscreen; click Editor or press F10 to switch between the classroom and the detailed editor. The Tools menu moves the dock to the opposite edge. Escape dismisses a tool panel or exits fullscreen. This workspace uses native per-monitor DPI rendering. An explicit `--workspace editor` launch opens the compatibility editor; `--workspace window` starts the classroom in a window.
 
